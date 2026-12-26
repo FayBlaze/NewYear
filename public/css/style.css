@@ -1,0 +1,508 @@
+:root {
+    --bg: #ffffff;
+    --grid-line: #d8d8d8;
+    --black: #000000;
+    --pink: #ff6fa5;
+    --lime: #c8f34d;
+    --purple: #625df5;
+    --purple-grid: rgba(255, 255, 255, 0.16);
+    --gray: #e5e5e5;
+    --border: 3px solid #000000;
+    --shadow: 4px 4px 0 #000000;
+    --shadow-lg: 6px 6px 0 #000000;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    min-height: 100%;
+    font-family: 'Space Mono', monospace;
+    color: var(--black);
+    background-color: var(--pink);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Mobile-first canvas (tampil full di HP, berbingkai poster di layar lebar) */
+.page-frame {
+    min-height: 100vh;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    background-color: var(--bg);
+    background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 26px 26px;
+    display: flex;
+    flex-direction: column;
+    border-left: var(--border);
+    border-right: var(--border);
+}
+
+@media (min-width: 520px) {
+    body {
+        padding: 20px 12px;
+    }
+    .page-frame {
+        min-height: calc(100vh - 40px);
+        border: var(--border);
+        box-shadow: 8px 8px 0 var(--black);
+    }
+}
+
+/* Utilities Background */
+.bg-grid-white {
+    background-color: var(--bg);
+    background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 26px 26px;
+}
+
+.bg-pink { background-color: var(--pink); }
+.bg-lime { background-color: var(--lime); }
+.bg-white { background-color: var(--bg); }
+
+.bg-purple-grid {
+    background-color: var(--purple);
+    background-image:
+        linear-gradient(to right, var(--purple-grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--purple-grid) 1px, transparent 1px);
+    background-size: 26px 26px;
+    color: var(--bg);
+}
+
+/* Typography */
+.font-display {
+    font-family: 'Archivo Black', sans-serif;
+    text-transform: uppercase;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+}
+
+.title-xl { font-size: clamp(2.1rem, 9vw, 2.8rem); }
+.title-lg { font-size: clamp(1.45rem, 6vw, 1.9rem); }
+.title-md { font-size: 1.15rem; }
+
+.text-sm { font-size: 0.82rem; line-height: 1.65; }
+.text-xs { font-size: 0.72rem; line-height: 1.5; }
+
+/* Top & Bottom Bar ala referensi */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    background: var(--bg);
+    border-bottom: var(--border);
+    gap: 10px;
+}
+
+.brand-pill {
+    display: inline-block;
+    background: var(--lime);
+    border: 2px solid var(--black);
+    box-shadow: 3px 3px 0 var(--black);
+    padding: 5px 10px;
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+}
+
+.tag {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: 2px solid var(--black);
+    box-shadow: 3px 3px 0 var(--black);
+}
+
+.tag-purple { background: var(--purple); color: var(--bg); }
+.tag-pink { background: var(--pink); color: var(--black); }
+.tag-lime { background: var(--lime); color: var(--black); }
+.tag-white { background: var(--bg); color: var(--black); }
+
+/* Section Blocks (terpisah garis hitam tegas) */
+.section {
+    padding: 22px 16px;
+    border-bottom: var(--border);
+}
+
+.section:last-child {
+    border-bottom: none;
+}
+
+/* Neo-Brutalism Cards */
+.card {
+    background: var(--bg);
+    border: var(--border);
+    box-shadow: var(--shadow-lg);
+    padding: 20px;
+}
+
+.card-lime { background: var(--lime); }
+.card-pink { background: var(--pink); }
+.card-gray { background: var(--gray); }
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    padding: 12px 18px;
+    border: var(--border);
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--black);
+    background: var(--bg);
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.btn-block { width: 100%; }
+.btn-lime { background: var(--lime); }
+.btn-pink { background: var(--pink); }
+.btn-purple { background: var(--purple); color: var(--bg); }
+
+.btn:active:not(:disabled) {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 var(--black);
+}
+
+.btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.btn-icon-sq {
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    font-size: 1rem;
+    border: 2.5px solid var(--black);
+    box-shadow: 3px 3px 0 var(--black);
+}
+
+/* Inputs & Form */
+.field-label {
+    display: block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input, .textarea {
+    width: 100%;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.9rem;
+    padding: 12px 14px;
+    background: var(--bg);
+    color: var(--black);
+    border: var(--border);
+    box-shadow: 3px 3px 0 var(--black);
+    outline: none;
+    border-radius: 0;
+}
+
+.input:focus, .textarea:focus {
+    background: #fffde8;
+}
+
+.textarea {
+    min-height: 130px;
+    resize: vertical;
+    line-height: 1.55;
+}
+
+.eye-btn {
+    position: absolute;
+    right: 10px;
+    background: none;
+    border: none;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.7rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    padding: 4px 6px;
+    color: var(--black);
+}
+
+/* Status & Alerts */
+.alert {
+    padding: 10px 12px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    border: 2.5px solid var(--black);
+    box-shadow: 3px 3px 0 var(--black);
+    margin-top: 12px;
+}
+
+.alert-error { background: var(--pink); }
+.alert-ok { background: var(--lime); }
+
+/* Pagination Dots */
+.dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid var(--black);
+    background: var(--bg);
+    transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.dot.active {
+    background: var(--black);
+    transform: scale(1.15);
+}
+
+/* Password Stepper */
+.auth-center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 24px 16px;
+    gap: 16px;
+}
+
+.step-panel {
+    display: none;
+    animation: slideIn 0.25s ease;
+}
+
+.step-panel.active {
+    display: block;
+}
+
+.shake {
+    animation: shake 0.35s ease;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(18px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-8px); }
+    40% { transform: translateX(8px); }
+    60% { transform: translateX(-5px); }
+    80% { transform: translateX(5px); }
+}
+
+/* Music Player Bar (sticky di atas/bawah) */
+.music-bar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: var(--purple);
+    color: var(--bg);
+    border-bottom: var(--border);
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.music-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.music-meta {
+    flex: 1;
+    min-width: 0;
+}
+
+.music-title {
+    font-size: 0.74rem;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.music-sub {
+    font-size: 0.65rem;
+    opacity: 0.9;
+}
+
+.music-progress {
+    width: 100%;
+    height: 7px;
+    background: var(--bg);
+    border: 2px solid var(--black);
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.music-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--lime);
+    transition: width 0.2s linear;
+}
+
+.eq {
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 14px;
+}
+
+.eq span {
+    width: 3px;
+    height: 4px;
+    background: var(--lime);
+    display: block;
+}
+
+.eq.playing span:nth-child(1) { animation: bounce 0.6s infinite alternate; }
+.eq.playing span:nth-child(2) { animation: bounce 0.4s 0.15s infinite alternate; }
+.eq.playing span:nth-child(3) { animation: bounce 0.55s 0.3s infinite alternate; }
+
+@keyframes bounce {
+    from { height: 4px; }
+    to { height: 14px; }
+}
+
+/* Gallery Carousel (ala Featured Projects di referensi) */
+.carousel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    gap: 8px;
+}
+
+.carousel-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.carousel-frame {
+    border: var(--border);
+    box-shadow: var(--shadow-lg);
+    background: var(--bg);
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.3s ease;
+    touch-action: pan-y;
+}
+
+.carousel-slide {
+    min-width: 100%;
+}
+
+.slide-img-wrap {
+    background: var(--pink);
+    border-bottom: var(--border);
+    padding: 12px;
+}
+
+.slide-img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    border: var(--border);
+    box-shadow: 4px 4px 0 var(--lime);
+    background: var(--gray);
+}
+
+.slide-body {
+    padding: 14px;
+}
+
+/* Mood Chips (halaman Response) */
+.mood-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.mood-option input {
+    display: none;
+}
+
+.mood-option span {
+    display: block;
+    text-align: center;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 10px 8px;
+    border: 2.5px solid var(--black);
+    box-shadow: 3px 3px 0 var(--black);
+    background: var(--bg);
+    cursor: pointer;
+    transition: transform 0.08s ease;
+}
+
+.mood-option input:checked + span {
+    background: var(--lime);
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--black);
+}
+
+/* Mini Card Stack (ala Certifications) */
+.wish-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.wish-item {
+    background: var(--gray);
+    border: var(--border);
+    box-shadow: var(--shadow);
+    padding: 14px;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+    padding: 12px 16px;
+    background: var(--bg);
+    border-top: var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.68rem;
+}
+
+.hidden { display: none !important; }
