@@ -14,7 +14,9 @@
             WAH,<br>HEBAT
         </h1>
         <p class="text-sm" style="margin-top: 8px;">
-            mau maki akupun boleh, ga dibalas juga boleh.
+            mau maki akupun boleh, ga dibalas juga boleh.<br>
+            pencet dulu ini tapi<br>
+            ▼
         </p>
         <p class="text-xs" style="margin-top: 12px;"><strong>♫ What If I Call — Alex Crichton</strong></p>
     </section>
