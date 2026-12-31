@@ -79,23 +79,33 @@ class BirthdayController extends Controller
         }
 
         $photos = [
-            [
-                'src' => '/images/foto1.jpg',
-                'tag' => 'MEMORI 01',
-                'title' => 'Hari Pertama Kita',
-                'caption' => 'Masih ingat nggak momen random ini? Salah satu hari paling seru.',
+            'prologue' => [
+                'src' => '/images/prologue.jpg',
+                'title' => 'PROLOGUE',
             ],
-            [
-                'src' => '/images/foto2.jpg',
-                'tag' => 'MEMORI 02',
-                'title' => 'Tawa Paling Keras',
-                'caption' => 'Entah kenapa kalau sudah kumpul selalu lupa waktu.',
+            'chapter-12' => [
+                'src' => '/images/chapter-12.jpg',
+                'title' => 'CHAPTER 12',
             ],
-            [
-                'src' => '/images/foto3.jpg',
-                'tag' => 'MEMORI 03',
-                'title' => 'Favorit Sepanjang Masa',
-                'caption' => 'Semoga lebih banyak lagi foto kayak gini di umur barumu.',
+            'a-tragedy' => [
+                'src' => '/images/a-tragedy.jpg',
+                'title' => 'A TRAGEDY',
+            ],
+            'bravery-for-confession' => [
+                'src' => '/images/bravery%20for%20confession.jpg',
+                'title' => 'BRAVERY FOR CONFESSION',
+            ],
+            'the-stormy-sea' => [
+                'src' => '/images/the-stormy-sea.png',
+                'title' => 'THE STORMY SEA',
+            ],
+            'acceptances' => [
+                'src' => '/images/acceptances.jpg',
+                'title' => 'ACCEPTANCES',
+            ],
+            'yah-putus' => [
+                'src' => '/images/yah-putus.jpg',
+                'title' => 'EXTRA CHAPTER: YAH PUTUS',
             ],
         ];
 

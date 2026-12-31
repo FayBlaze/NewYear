@@ -88,7 +88,26 @@ html, body {
 .title-lg { font-size: clamp(1.45rem, 6vw, 1.9rem); }
 .title-md { font-size: 1.15rem; }
 
-.text-sm { font-size: 0.82rem; line-height: 1.65; }
+/* PERUBAHAN: Perbesar baris secara moderat, lalu ratakan huruf hingga selebar SELAMAT. */
+.title-lines {
+    width: max-content;
+    max-width: 100%;
+}
+
+.title-word {
+    display: block;
+    white-space: nowrap;
+}
+
+.title-word-spread {
+    display: flex;
+    justify-content: space-between;
+}
+
+.title-word-tahun { font-size: 1.15em; }
+.title-word-baru { font-size: 1.3em; }
+
+.text-sm { font-size: 0.82rem; line-height: 1.65; text-align: justify;}
 .text-xs { font-size: 0.72rem; line-height: 1.5; }
 
 /* Top & Bottom Bar ala referensi */
@@ -396,44 +415,12 @@ html, body {
     to { height: 14px; }
 }
 
-/* Gallery Carousel (ala Featured Projects di referensi) */
-.carousel-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 12px;
-    gap: 8px;
+/* PERUBAHAN: Tampilkan satu foto statis di dalam card pesan utama. */
+.message-photo-wrap {
+    margin-bottom: 16px;
 }
 
-.carousel-controls {
-    display: flex;
-    gap: 8px;
-}
-
-.carousel-frame {
-    border: var(--border);
-    box-shadow: var(--shadow-lg);
-    background: var(--bg);
-    overflow: hidden;
-}
-
-.carousel-track {
-    display: flex;
-    transition: transform 0.3s ease;
-    touch-action: pan-y;
-}
-
-.carousel-slide {
-    min-width: 100%;
-}
-
-.slide-img-wrap {
-    background: var(--pink);
-    border-bottom: var(--border);
-    padding: 12px;
-}
-
-.slide-img {
+.message-photo {
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
@@ -441,10 +428,6 @@ html, body {
     border: var(--border);
     box-shadow: 4px 4px 0 var(--lime);
     background: var(--gray);
-}
-
-.slide-body {
-    padding: 14px;
 }
 
 /* Mood Chips (halaman Response) */

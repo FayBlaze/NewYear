@@ -4,18 +4,19 @@
 
 @section('content')
     <header class="topbar">
-        <span class="brand-pill">&lt;/&gt; REPLY.BOX</span>
+        <span class="brand-pill">❄ NEW-YEAR.EDITION</span>
         <span class="tag tag-pink">SECRET LINK</span>
     </header>
 
     <section class="section bg-purple-grid">
         <span class="tag tag-lime" style="margin-bottom: 12px;">DROP A MESSAGE</span>
         <h1 class="font-display title-lg">
-            GIMANA<br>MENURUTMU?
+            WAH,<br>HEBAT
         </h1>
         <p class="text-sm" style="margin-top: 8px;">
-            Tulis kesan, balasan, atau satu permintaan kecilmu di sini. Pesannya langsung masuk ke inbox rahasiaku.
+            mau maki akupun boleh, ga dibalas juga boleh.
         </p>
+        <p class="text-xs" style="margin-top: 12px;"><strong>♫ What If I Call — Alex Crichton</strong></p>
     </section>
 
     <section class="section">
@@ -46,11 +47,6 @@
                 </div>
 
                 <div style="margin-bottom: 16px;">
-                    <label class="field-label" for="senderName">Nama Panggilan (Opsional)</label>
-                    <input id="senderName" name="nama" type="text" class="input" placeholder="Misal: Si paling sibuk">
-                </div>
-
-                <div style="margin-bottom: 16px;">
                     <label class="field-label" for="replyMessage">Pesan / Balasan</label>
                     <textarea id="replyMessage" name="pesan" class="textarea" placeholder="Tulis apa aja yang mau kamu sampaikan..." required></textarea>
                 </div>
@@ -78,10 +74,31 @@
         <span class="brand-pill" style="font-size:0.62rem;">PRIVATE</span>
         <span>POWERED BY FORMSPREE</span>
     </footer>
+    <audio id="responseMusic" src="/audio/Alex%20Crichton%20-%20What%20If%20I%20Call.mp3" autoplay loop preload="auto" playsinline></audio>
 @endsection
 
 @push('scripts')
 <script>
+    const responseMusic = document.getElementById('responseMusic');
+
+    async function tryPlayResponseMusic() {
+        try {
+            await responseMusic.play();
+        } catch (err) {
+            if (err.name !== 'NotAllowedError') {
+                console.error('Gagal memutar lagu:', err);
+            }
+        }
+    }
+
+    window.addEventListener('DOMContentLoaded', tryPlayResponseMusic);
+    document.addEventListener('touchstart', () => {
+        if (responseMusic.paused) tryPlayResponseMusic();
+    }, { once: true, passive: true });
+    document.addEventListener('click', () => {
+        if (responseMusic.paused) tryPlayResponseMusic();
+    }, { once: true });
+
     const form = document.getElementById('responseForm');
     const btnSend = document.getElementById('btnSend');
     const alertBox = document.getElementById('responseAlert');

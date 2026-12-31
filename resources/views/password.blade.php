@@ -4,18 +4,26 @@
 
 @section('content')
     <header class="topbar">
-        <span class="brand-pill">&lt;/&gt; NEW-YEAR.EDITION</span>
+        <span class="brand-pill">❄ NEW-YEAR.EDITION</span>
         <span class="tag tag-pink" id="stepBadge">01 / 02</span>
     </header>
 
     <section class="auth-center">
         <div>
             <!-- <span class="tag tag-pink">PRIVATE ACCESS</span> -->
-            <h1 class="font-display title-xl" style="margin-top: 12px;">
-                BUKA<br>KADOMU
+            <h1 class="font-display title-xl title-lines" style="margin-top: 12px; margin-bottom: 24px;">
+                <span class="title-word">SELAMAT</span>
+                <span class="title-word title-word-spread title-word-tahun">
+                    <span>T</span><span>A</span><span>H</span><span>U</span><span>N</span>
+                </span>
+                <span class="title-word title-word-spread title-word-baru">
+                    <span>B</span><span>A</span><span>R</span><span>U</span>
+                </span>
             </h1>
             <p class="text-sm" style="margin-top: 8px;">
-                Jawab 2 pertanyaan rahasia dulu biar bisa masuk ke halaman spesial.
+                disclaimer: ini sebenarnya udah gw buat jauh sebelum kejadian malam itu yak,
+                cuma karena dibuang sayang, ya tetap gw kirim aja deh, dengan beberapa perubahan
+                he he he
             </p>
         </div>
 
@@ -23,7 +31,7 @@
             {{-- STEP 1 --}}
             <div class="step-panel active" id="step1">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-                    <span class="tag tag-lime">PERTANYAAN 1</span>
+                    <span class="tag tag-purple">PERTANYAAN 1</span>
                     <span class="text-xs" style="font-weight:700;">STEP 1</span>
                 </div>
 
@@ -84,8 +92,8 @@
     </section>
 
     <footer class="footer">
-        <span class="brand-pill" style="font-size:0.62rem;">FOR YOU</span>
-        <span>LOCKED WITH ♥</span>
+        <span class="brand-pill" style="font-size:0.62rem;">TO MANNA</span>
+        <span>//MADE BY HEART</span>
     </footer>
 @endsection
 
