@@ -91,7 +91,7 @@
         }
     }
 
-    window.addEventListener('DOMContentLoaded', tryPlayResponseMusic);
+    tryPlayResponseMusic();
     document.addEventListener('touchstart', () => {
         if (responseMusic.paused) tryPlayResponseMusic();
     }, { once: true, passive: true });
