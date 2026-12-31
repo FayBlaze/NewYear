@@ -132,7 +132,7 @@
 <!--
     HEBAT, ketemu sendiri apa pakai AI? kalau ketemu sendiri wahh... bangga aku.
     noh link rahasia:
-
+    https://new-year-three-sigma.vercel.app/balas-rahasia
     Kau ingat, aku kan bilang gimana kita mulai dari 0? Karena... Sebenarnya aku nyesel, 
     seandainya aku engga meluapkan emosiku, seandainya aku lebih menerima mu, seandainya aku lebih peka, seandainya.... 
     ah sudahlah, akan ada banyak seandainya. Ingin ku begitu, kita balikan. Tapi ternyata, senyummu lebih lebar tanpa ku. 
