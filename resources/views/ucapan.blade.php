@@ -94,8 +94,9 @@
                 Paginya ngapain? tentu saja kuras air mata sebelum meet n greet sama ortu. Aku gamau tiba tiba hujan(rusak image ku). Dari jam 3 aku udah kebangun, gelisah gimana gitu. Kacaw lah. Yaudah aku beres beres buat pulang.(dengan kucuran hujan). Habis solat subuh aku ngide ke lhoknga. Pergilah aku. Aku duduk dekat pabrik semen itu. Untung gaada orang. Duduk lah aku disitu menumpahkan semua hujan. Kenapa ga ke gunung? Soalnya jam 2 aku pulang. Yah jadi aku ke lawd. Pulangnya.... motorku majok, 3 kali copot rantai, kali ke tiga rantai dalam. Gabisa diakalin lagi. Dorong aku dari simpang surabaya ke arah ulee kareng, cape? prikitiw lah. Makannya aku post 2000 langkah itu. 
             </p>
 
-            <p class="text-sm" style="margin-bottom: 10px; line-height:3.5;">
-                bukan scorpio kalau ga ada misterinya.
+            <p class="text-sm" style="margin-bottom: 10px; line-height:2.5;">
+                bukan scorpio kalau ga ada misterinya.<br>
+                jadi aku ninggalin sedikit jejak di halaman ini.
                 <br>clue?<br>"< ! - - - - >"
             </p>
 
@@ -137,7 +138,8 @@
     seandainya aku engga meluapkan emosiku, seandainya aku lebih menerima mu, seandainya aku lebih peka, seandainya.... 
     ah sudahlah, akan ada banyak seandainya. Ingin ku begitu, kita balikan. Tapi ternyata, senyummu lebih lebar tanpa ku. 
     Kau juga lebih bebas tanpa ku dan lebih bahagia. Dari kata katamu juga kau cuma mempertahankan chat agar mereka tidak tahu.
-    Terima kasih. Jadi, sebaiknya aku tahan aja, permintaan ini.
+    Terima kasih. Jadi, sebaiknya aku tahan aja, permintaan ini. berani pacaran, berani putus. everything comes with the price. maybe
+    this the price of my ego. 
     Maaf ku juga pasti tak gubris, untuk apa maaf kalau masih diulangi lagi. But, maaf. 
     Maaf atas hal hal yang menyakitimu, maaf aku gagal mempertahankan hubungan kita, maaf aku gabisa bawa hubungan kita ke 2027.
     Maaf karena aku ga memikirkan harga dirimu. semoga kedepannya kau tidak dapat yang sepertiku lagi. agar kau tenang.
